@@ -1,48 +1,42 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import Images from '../assets/Images/logo-removebg.png'
 
 const Header = () => {
   return (
-    <div>
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <Link class="navbar-brand" to="/">Navbar</Link>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <Link class="nav-link active" aria-current="page" to="/">Home</Link>
-        </li>
-        <li class="nav-item">
-          <Link class="nav-link" to="/about">About</Link>
-        </li>
-        <li class="nav-item">
-          <Link class="nav-link" to="/contact">Contatc</Link>
-        </li>
-        <li class="nav-item dropdown">
-          <Link class="nav-link dropdown-toggle" to="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Dropdown
+    <div> 
+      <nav className="navbar navbar-expand-lg  bg-dark shadow-sm-light">
+        <div className="container-fluid">
+          <Link className="navbar-brand" to="/">
+            <img src={Images} className="w-90"
+              style={{ height: "11vh", }} alt="logo" />
           </Link>
-          <ul class="dropdown-menu">
-            <li><Link class="dropdown-item" to="#">Action</Link></li>
-            <li><Link class="dropdown-item" to="#">Another action</Link></li>
-            <li><hr class="dropdown-divider" /></li>
-            <li><Link class="dropdown-item" to="#">Something else here</Link></li>
-          </ul>
-        </li>
-        <li class="nav-item">
-          <Link class="nav-link disabled" aria-disabled="true">Disabled</Link>
-        </li>
-      </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
-      </form>
-    </div>
-  </div>
-</nav>
+          <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span className="navbar-toggler-icon" style={{ backgroundImage: "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23ebb113ff' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='m4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e\")" }}></span>
+          </button>
+          <div className="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul className="navbar-nav me-auto mb-2 mb-lg-0">
+              <li className="nav-item">
+                <Link className="nav-link active text-light" aria-current="page" to="/">Home</Link>
+              </li>
+              <li className="nav-item">
+                <Link className="nav-link text-light" to="/about">About Us</Link>
+              </li>
+              <li className="nav-item">
+                <Link className="nav-link text-light" to="/contact">Contact Us</Link>
+              </li>
+              <li className="nav-item">
+                <Link className="nav-link text-light" to="/Menu">Menu</Link>
+              </li>
+
+            </ul>
+            <form className="d-flex" role="search">
+              <input className="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+              <button className="btn btn-outline-light" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
     </div>
   )
 }
